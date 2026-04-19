@@ -1,55 +1,63 @@
-# 🤖 Building an AI with a Unique Voice
+# GPT-2 Fine-Tuning for Custom Fairy Tale Style Generation
 
-This project explores how to fine-tune **GPT-2** to generate text in a specific, human-like voice — making AI sound *less* like AI.
+A natural language generation project focused on fine-tuning GPT-2 to produce text in a fairy-tale inspired storytelling voice. The goal is to adapt a general-purpose language model to a more specific tone, structure, and narrative style.
 
----
+## Project Goal
 
-## 🧠 The Big Idea: Giving GPT-2 a Personality
+This project explores how transformer-based language models can be adapted to generate stylistically consistent creative writing. The training corpus is based on classic fairy tale material, enabling GPT-2 to learn whimsical phrasing, narrative pacing, and fantasy-oriented language patterns.
 
-Language models are excellent at generating coherent text, but can they emulate a *style* — a specific voice, tone, or emotion?
+## Dataset
 
-In this task, I fine-tuned GPT-2 on a custom dataset written in the style of **classic fairy tales**, aiming to teach the model how to write like a whimsical storyteller.
+The project uses a curated text file, `ClassicFairyTales.txt`, built from public-domain fairy tales such as Grimm and Andersen stories.
 
----
+Dataset preparation includes:
 
-## 📚 Dataset: `ClassicFairyTales.txt`
+- cleaning formatting noise and metadata
+- preserving a consistent storytelling tone
+- tokenizing text with the GPT-2 tokenizer
 
-Curated from public domain fairy tales (Grimm & Andersen).  
-- Cleaned formatting and removed metadata  
-- Consistent tone and storytelling structure  
-- Used GPT-2’s tokenizer (Byte Pair Encoding)
+## Tech Stack
 
----
+- Python
+- Hugging Face Transformers
+- PyTorch
+- Jupyter Notebook
 
-## 🚀 How to Run This Project
+## Training Configuration
 
-1. Clone the repository or upload files to Colab.
-2. Open `GPT2_Custom_Voice_Fine_Tuning.ipynb` in Google Colab.
-3. Upload the `ClassicFairyTales.txt` dataset.
-4. Follow the notebook step-by-step to train and generate text.
+Typical settings used in the notebook:
 
----
+- epochs: 3 to 5
+- batch size: 8
+- learning rate: 5e-5
+- block size: 128
 
-## ⚙️ Key Training Settings
+## How To Run
 
-| Parameter                   | Value     |
-|----------------------------|-----------|
-| `num_train_epochs`         | 3 to 5     |
-| `per_device_train_batch_size` | 8     |
-| `learning_rate`            | 5e-5      |
-| `block_size`               | 128       |
+1. Open `GPT2_Custom_Voice_Fine_Tuning.ipynb` in Jupyter Notebook or Google Colab.
+2. Upload or place `ClassicFairyTales.txt` in the working environment.
+3. Run the notebook cells to tokenize, fine-tune, and generate sample output.
 
----
+## Example Use Case
 
-## ✨ Sample Output
+Prompt:
 
-**Prompt:** `"In a quiet village where the sun never rose,"`  
-**Output:** `"...a girl with a lantern of dreams wandered between shadows, trading stories with ghosts and planting hope under moonlight."`
+`In a quiet village where the sun never rose,`
 
----
+The model is trained to continue the passage in a fairy-tale style with descriptive, imaginative language.
 
-> 💬 *"Style isn’t just aesthetics — it’s how machines learn to *feel*."*
+## Learning Focus
 
----
+This project demonstrates:
 
-**Made with 💡 and GPT-2 | By Abhishek Kumar**
+- transformer fine-tuning fundamentals
+- style transfer through domain-specific text data
+- creative text generation with GPT-2
+- practical experimentation with notebook-based NLP workflows
+
+## Future Improvements
+
+- evaluate output consistency more systematically
+- compare GPT-2 with newer causal language models
+- add configurable prompt sampling settings
+- publish generated examples and qualitative analysis
