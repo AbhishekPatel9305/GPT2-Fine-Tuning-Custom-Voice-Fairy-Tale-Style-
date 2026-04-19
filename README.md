@@ -2,9 +2,9 @@
 
 A natural language generation project focused on fine-tuning GPT-2 to produce text in a fairy-tale inspired storytelling voice. The goal is to adapt a general-purpose language model to a more specific tone, structure, and narrative style.
 
-## Project Goal
+## About
 
-This project explores how transformer-based language models can be adapted to generate stylistically consistent creative writing. The training corpus is based on classic fairy tale material, enabling GPT-2 to learn whimsical phrasing, narrative pacing, and fantasy-oriented language patterns.
+This repository explores style-focused language model adaptation for creative writing. By training GPT-2 on a curated fairy-tale corpus, the project demonstrates how transformer models can be guided toward a recognizable narrative voice instead of generic text generation.
 
 ## Dataset
 
@@ -15,6 +15,13 @@ Dataset preparation includes:
 - cleaning formatting noise and metadata
 - preserving a consistent storytelling tone
 - tokenizing text with the GPT-2 tokenizer
+
+## Repository Contents
+
+- `GPT2_Custom_Voice_Fine_Tuning.ipynb` - notebook for fine-tuning and text generation
+- `ClassicFairyTales.txt` - training corpus
+- `sample_outputs.txt` - generated text samples
+- `README.md` - project documentation
 
 ## Tech Stack
 
