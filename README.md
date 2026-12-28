@@ -29,3 +29,15 @@ python -m src.fableforge.train --corpus ClassicFairyTales.txt --epochs 3 --out c
 ```bash
 pytest -v
 ```
+
+## Deployment
+
+- **Streamlit Community Cloud (free):** [Deploy app.py](https://share.streamlit.io/deploy?repository=AbhishekPatel9305/GPT2-Fine-Tuning-Custom-Voice-Fairy-Tale-Style-&branch=main&mainModule=app.py)
+- **Render (Docker):** [Deploy to Render](https://render.com/deploy?repo=https://github.com/AbhishekPatel9305/GPT2-Fine-Tuning-Custom-Voice-Fairy-Tale-Style-)
+- **Notebook (Colab):** [Open in Google Colab](https://colab.research.google.com/github/AbhishekPatel9305/GPT2-Fine-Tuning-Custom-Voice-Fairy-Tale-Style-/blob/main/GPT2_Custom_Voice_Fine_Tuning.ipynb)
+- **Local Docker:**
+
+```bash
+docker build -t fableforge-story-studio .
+docker run --rm -p 8501:8501 fableforge-story-studio
+```
